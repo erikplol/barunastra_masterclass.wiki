@@ -1,4 +1,5 @@
 ## Daftar Isi
+
 - [Pendahuluan](#pendahuluan)
 - [OpenCV-Python](#Opencv-Python)
 - [Membaca dan Menampilkan Gambar](#membaca-dan-menampilkan-gambar)
@@ -10,7 +11,6 @@
 - [Menampilkan FPS (Frame per Second)](#menampilkan-fps-frame-per-second)
 - [Menggambar Bentuk (Shapes)](#menggambar-bentuk-shapes)
 
-***
 # Pendahuluan
 OpenCV dibangun oleh Gary Bradski di Intel pada 1999, dan rilisan pertamanya keluar di tahun 2000. Vadim Pisarevsky bergabung dengan Gary Bradsky untuk memimpin tim perangkat lunak OpenCV Intel di Rusia. Pada tahun 2005, OpenCV digunakan pada Stanley, kendaraan yang memenangkan DARPA Grand Challenge 2005. Setelah itu, pengembangan aktif OpenCV dilanjutkan dengan dukungan dari Willow Garage, dengan Gary Bradsky dan Vadim Pisarevsky memimpin proyek ini. Saat ini, OpenCV mendukung berbagai algoritma terkait Computer Vision dan Pembelajaran Mesin (Machine Learning) yang terus berkembang setiap harinya.
 ![image](https://github.com/user-attachments/assets/8baf6321-ce65-4f15-8a40-c7d85c227b68)
@@ -27,11 +27,14 @@ Dibandingkan dengan bahasa seperti C/C++, Python lebih lambat. Namun, Python dap
 
 # Instalasi
 Karena kita membutuhkan library tambahan yaitu OpenCV, maka kita harus melakukan proses instalasi library tersebut ke dalam Python kita. Kita dapat menginstalnya dengan perintah berikut pada terminal:
-```pip install opencv-pyton```
+```
+pip install opencv-pyton
+```
 
 # Membaca dan Menampilkan Gambar
 Salah satu tugas dasar dalam Computer Vision adalah membaca dan menampilkan gambar. Berikut adalah contoh kode sederhana untuk membaca dan menampilkan gambar menggunakan OpenCV:
-```import cv2
+```
+import cv2
 
 # Membaca gambar dari file
 img = cv2.imread('path_to_image.jpg')
@@ -58,7 +61,8 @@ Banyak algoritma dalam pengolahan gambar, seperti deteksi wajah, deteksi tepi (C
 Gambar grayscale membutuhkan lebih sedikit ruang memori dibandingkan gambar berwarna. Ini berguna untuk aplikasi dengan batasan memori atau ketika bekerja dengan dataset besar.
 
 Berikut adalah contoh dari program untuk mengubah warna gambar:
-```# Konversi gambar menjadi grayscale
+```
+# Konversi gambar menjadi grayscale
 gray_img = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
 
 # Menampilkan gambar grayscale
@@ -81,12 +85,14 @@ cv2.destroyAllWindows()
 
 # Menyimpan Gambar
 Anda dapat menyimpan hasil gambar setelah proses pengolahan dengan menggunakan cv2.imwrite().
-```# Menyimpan gambar grayscale ke file baru
+```
+# Menyimpan gambar grayscale ke file baru
 cv2.imwrite('gray_image.jpg', gray_img)
 ```
 # Mengakses Kamera/Webcam
 OpenCV memungkinkan kita untuk menggunakan kamera perangkat untuk melakukan streaming video secara real-time.
-```# Mengakses kamera (0 adalah default kamera pertama)
+```
+# Mengakses kamera (0 adalah default kamera pertama)
 cap = cv2.VideoCapture(0)
 
 while True:
@@ -107,7 +113,8 @@ cv2.destroyAllWindows()
 
 # Menambahkan Teks pada Video
 Untuk menambahkan teks di atas video atau gambar, kita dapat menggunakan fungsi cv2.putText(). Berikut adalah contoh menambahkan teks "Hello OpenCV" di sudut kiri atas frame video:
-```import cv2
+```
+import cv2
 
 cap = cv2.VideoCapture(0)
 
@@ -140,7 +147,8 @@ Parameter cv2.putText():
 
 # Menampilkan FPS (Frame per Second)
 Untuk menampilkan FPS, kita bisa menghitung waktu yang dibutuhkan untuk memproses setiap frame dan kemudian menghitung FPS. Berikut contohnya:
-```import cv2
+```
+import cv2
 import time
 
 cap = cv2.VideoCapture(0)
@@ -177,7 +185,8 @@ Penjelasan perhitungan FPS:
 
 # Menggambar Bentuk (Shapes)
 OpenCV menyediakan fungsi untuk menggambar bentuk seperti garis, lingkaran, persegi panjang, dll. Berikut contohnya:
-```import cv2
+```
+import cv2
 
 cap = cv2.VideoCapture(0)
 
@@ -205,6 +214,6 @@ cap.release()
 cv2.destroyAllWindows()
 ```
 Fungsi untuk menggambar shapes:
-*cv2.rectangle(frame, start_point, end_point, color, thickness) untuk menggambar persegi panjang.
-*cv2.circle(frame, center_point, radius, color, thickness) untuk menggambar lingkaran.
-*cv2.line(frame, start_point, end_point, color, thickness) untuk menggambar garis.
+* cv2.rectangle(frame, start_point, end_point, color, thickness) untuk menggambar persegi panjang.
+* cv2.circle(frame, center_point, radius, color, thickness) untuk menggambar lingkaran.
+* cv2.line(frame, start_point, end_point, color, thickness) untuk menggambar garis.
