@@ -180,8 +180,8 @@ cap.release()
 cv2.destroyAllWindows()
 ```
 Penjelasan perhitungan FPS:
-*new_frame_time diambil menggunakan time.time() untuk menangkap waktu saat ini.
-*FPS dihitung sebagai kebalikan dari selisih waktu antara frame sebelumnya dan frame saat ini.
+* new_frame_time diambil menggunakan time.time() untuk menangkap waktu saat ini.
+* FPS dihitung sebagai kebalikan dari selisih waktu antara frame sebelumnya dan frame saat ini.
 
 # Menggambar Bentuk (Shapes)
 OpenCV menyediakan fungsi untuk menggambar bentuk seperti garis, lingkaran, persegi panjang, dll. Berikut contohnya:
