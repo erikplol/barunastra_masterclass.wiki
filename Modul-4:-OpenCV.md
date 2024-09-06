@@ -2,14 +2,14 @@
 
 - [Pendahuluan](#pendahuluan)
 - [OpenCV-Python](#OpenCV-Python)
-- [Membaca dan Menampilkan Gambar](#Membaca dan Menampilkan Gambar)
-- [Mengubah Warna Gambar](#Mengubah Warna Gambar)
-- [Deteksi Tepi dengan Canny Edge Detection](#Deteksi Tepi dengan Canny Edge Detection)
-- [Menyimpan Gambar](#Menyimpan Gambar)
-- [Mengakses Kamera/Webcam](#Mengakses Kamera/Webcam)
-- [Menambahkan Teks pada Video](#Menambahkan Teks pada Video)
-- [Menampilkan FPS (Frame per Second)](Menampilkan FPS (Frame per Second))
-- [Menggambar Bentuk (Shapes)](#Menggambar Bentuk (Shapes))
+- [Membaca dan Menampilkan Gambar](#Membaca)
+- [Mengubah Warna Gambar](#Mengubah)
+- [Deteksi Tepi dengan Canny Edge Detection](#Deteksi)
+- [Menyimpan Gambar](#Menyimpan)
+- [Mengakses Kamera/Webcam](#Mengakses)
+- [Menambahkan Teks pada Video](#Menambahkan)
+- [Menampilkan FPS (Frame per Second)](Menampilkan)
+- [Menggambar Bentuk (Shapes)](#Menggambar)
 
 ***
 #Pendahuluan
