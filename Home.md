@@ -21,6 +21,13 @@
 * Recursive
 * Lambda
 
-### [Modul 4: OpenCV](https://github.com/erikplol/barunastra_masterclass/wiki/Modul-4:-OpenCV)
+### [Modul 4: OpenCV]
+* Mengubah Warna Gambar
+* Deteksi Tepi dengan Canny Edge Detection
+* Menyimpan Gambar
+* Mengakses Kamera/Webcam
+* Menambahkan Teks pada Video
+* Menampilkan FPS (Frame per Second)
+* Menggambar Bentuk (Shapes)
 
 ### Modul 5: YOLO
