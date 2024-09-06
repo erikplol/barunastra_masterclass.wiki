@@ -1,23 +1,25 @@
 ## Daftar Isi
-
 - [Pendahuluan](#pendahuluan)
-- [OpenCV-Python](#OpenCV-Python)
+- [OpenCV-Python](#Opencv-Python)
 - [Membaca dan Menampilkan Gambar](#membaca-dan-menampilkan-gambar)
 - [Mengubah Warna Gambar](#mengubah-warna-gambar)
 - [Deteksi Tepi dengan Canny Edge Detection](#deteksi-tepi-dengan-canny-edge-detection)
 - [Menyimpan Gambar](#menyimpan-gambar)
 - [Mengakses Kamera/Webcam](#mengakses-kamera/webcam)
 - [Menambahkan Teks pada Video](#menambahkan-teks-pada-video)
-- [Menampilkan FPS (Frame per Second)](#menampilkan-fps-(frame-per-second))
-- [Menggambar Bentuk (Shapes)](#menggambar-bentuk-(shapes))
+- [Menampilkan FPS (Frame per Second)](#menampilkan-fps-frame-per-second)
+- [Menggambar Bentuk (Shapes)](#menggambar-bentuk-shapes)
 
 ***
 # Pendahuluan
 OpenCV dibangun oleh Gary Bradski di Intel pada 1999, dan rilisan pertamanya keluar di tahun 2000. Vadim Pisarevsky bergabung dengan Gary Bradsky untuk memimpin tim perangkat lunak OpenCV Intel di Rusia. Pada tahun 2005, OpenCV digunakan pada Stanley, kendaraan yang memenangkan DARPA Grand Challenge 2005. Setelah itu, pengembangan aktif OpenCV dilanjutkan dengan dukungan dari Willow Garage, dengan Gary Bradsky dan Vadim Pisarevsky memimpin proyek ini. Saat ini, OpenCV mendukung berbagai algoritma terkait Computer Vision dan Pembelajaran Mesin (Machine Learning) yang terus berkembang setiap harinya.
 ![image](https://github.com/user-attachments/assets/8baf6321-ce65-4f15-8a40-c7d85c227b68)
-Mobil Autonomous Stanley - Darpa Grand Challenge
 
-OpenCV mendukung berbagai bahasa pemrograman seperti C++, Python, Java, dan lain-lain, serta tersedia di berbagai platform termasuk Windows, Linux, OS X, Android, dan iOS. Antarmuka untuk operasi GPU kecepatan tinggi yang berbasis CUDA dan OpenCL juga sedang dalam pengembangan aktif.
+**Contoh Aplikasi OpenCV:**
+- Deteksi Objek
+- Pemrosesan Gambar
+- Pelacakan Objek dalam Video
+- Pengenalan Wajah
 
 # OpenCV-Python
 OpenCV-Python adalah library untuk Python yang dirancang untuk menyelesaikan masalah Computer Vision. Python adalah bahasa pemrograman umum yang dimulai oleh Guido van Rossum dan menjadi sangat populer dengan cepat, terutama karena kesederhanaan dan keterbacaan kodenya. Python memungkinkan pemrogram untuk mengekspresikan ide dalam baris kode yang lebih sedikit tanpa mengurangi keterbacaan.
@@ -25,11 +27,11 @@ Dibandingkan dengan bahasa seperti C/C++, Python lebih lambat. Namun, Python dap
 
 # Instalasi
 Karena kita membutuhkan library tambahan yaitu OpenCV, maka kita harus melakukan proses instalasi library tersebut ke dalam Python kita. Kita dapat menginstalnya dengan perintah berikut pada terminal:
-`pip install opencv-pyton`
+```pip install opencv-pyton```
 
 # Membaca dan Menampilkan Gambar
 Salah satu tugas dasar dalam Computer Vision adalah membaca dan menampilkan gambar. Berikut adalah contoh kode sederhana untuk membaca dan menampilkan gambar menggunakan OpenCV:
-`import cv2
+```import cv2
 
 # Membaca gambar dari file
 img = cv2.imread('path_to_image.jpg')
@@ -40,7 +42,7 @@ cv2.imshow('Gambar', img)
 # Menunggu tombol apapun untuk menutup jendela
 cv2.waitKey(0)
 cv2.destroyAllWindows()
-`
+```
 
 # Mengubah Warna Gambar
 OpenCV mendukung banyak konversi warna. Salah satu yang paling sering digunakan adalah konversi dari BGR ke Grayscale. Konversi gambar ke grayscale sering digunakan dalam OpenCV karena beberapa alasan utama:
@@ -56,18 +58,18 @@ Banyak algoritma dalam pengolahan gambar, seperti deteksi wajah, deteksi tepi (C
 Gambar grayscale membutuhkan lebih sedikit ruang memori dibandingkan gambar berwarna. Ini berguna untuk aplikasi dengan batasan memori atau ketika bekerja dengan dataset besar.
 
 Berikut adalah contoh dari program untuk mengubah warna gambar:
-`# Konversi gambar menjadi grayscale
+```# Konversi gambar menjadi grayscale
 gray_img = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
 
 # Menampilkan gambar grayscale
 cv2.imshow('Gambar Grayscale', gray_img)
 cv2.waitKey(0)
 cv2.destroyAllWindows()
-`
+```
 
 # Deteksi Tepi dengan Canny Edge Detection
 Deteksi tepi adalah teknik penting dalam Computer Vision. OpenCV menyediakan fungsi Canny() untuk mendeteksi tepi pada gambar.
-`
+```
 # Melakukan deteksi tepi dengan algoritma Canny
 edges = cv2.Canny(gray_img, 100, 200)
 
@@ -75,16 +77,16 @@ edges = cv2.Canny(gray_img, 100, 200)
 cv2.imshow('Deteksi Tepi', edges)
 cv2.waitKey(0)
 cv2.destroyAllWindows()
-`
+```
 
 # Menyimpan Gambar
 Anda dapat menyimpan hasil gambar setelah proses pengolahan dengan menggunakan cv2.imwrite().
-`# Menyimpan gambar grayscale ke file baru
+```# Menyimpan gambar grayscale ke file baru
 cv2.imwrite('gray_image.jpg', gray_img)
-`
+```
 # Mengakses Kamera/Webcam
 OpenCV memungkinkan kita untuk menggunakan kamera perangkat untuk melakukan streaming video secara real-time.
-`# Mengakses kamera (0 adalah default kamera pertama)
+```# Mengakses kamera (0 adalah default kamera pertama)
 cap = cv2.VideoCapture(0)
 
 while True:
@@ -101,11 +103,11 @@ while True:
 # Melepaskan objek kamera dan menutup jendela
 cap.release()
 cv2.destroyAllWindows()
-`
+```
 
 # Menambahkan Teks pada Video
 Untuk menambahkan teks di atas video atau gambar, kita dapat menggunakan fungsi cv2.putText(). Berikut adalah contoh menambahkan teks "Hello OpenCV" di sudut kiri atas frame video:
-`import cv2
+```import cv2
 
 cap = cv2.VideoCapture(0)
 
@@ -125,7 +127,7 @@ while True:
 
 cap.release()
 cv2.destroyAllWindows()
-`
+```
 Parameter cv2.putText():
 * frame: Gambar atau frame di mana teks akan ditambahkan.
 * 'Hello OpenCV': Teks yang ingin ditampilkan.
@@ -138,7 +140,7 @@ Parameter cv2.putText():
 
 # Menampilkan FPS (Frame per Second)
 Untuk menampilkan FPS, kita bisa menghitung waktu yang dibutuhkan untuk memproses setiap frame dan kemudian menghitung FPS. Berikut contohnya:
-`import cv2
+```import cv2
 import time
 
 cap = cv2.VideoCapture(0)
@@ -168,14 +170,14 @@ while True:
 
 cap.release()
 cv2.destroyAllWindows()
-`
+```
 Penjelasan perhitungan FPS:
 *new_frame_time diambil menggunakan time.time() untuk menangkap waktu saat ini.
 *FPS dihitung sebagai kebalikan dari selisih waktu antara frame sebelumnya dan frame saat ini.
 
 # Menggambar Bentuk (Shapes)
 OpenCV menyediakan fungsi untuk menggambar bentuk seperti garis, lingkaran, persegi panjang, dll. Berikut contohnya:
-`import cv2
+```import cv2
 
 cap = cv2.VideoCapture(0)
 
@@ -201,7 +203,7 @@ while True:
 
 cap.release()
 cv2.destroyAllWindows()
-`
+```
 Fungsi untuk menggambar shapes:
 *cv2.rectangle(frame, start_point, end_point, color, thickness) untuk menggambar persegi panjang.
 *cv2.circle(frame, center_point, radius, color, thickness) untuk menggambar lingkaran.
