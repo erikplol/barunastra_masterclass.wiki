@@ -21,6 +21,6 @@
 * Recursive
 * Lambda
 
-### Modul 4: OpenCV
+### [Modul 4: OpenCV](https://github.com/erikplol/barunastra_masterclass/wiki/Modul-4:-OpenCV)
 
 ### Modul 5: YOLO
