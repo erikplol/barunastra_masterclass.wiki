@@ -21,7 +21,7 @@
 * Recursive
 * Lambda
 
-### [Modul 4: OpenCV]
+### [Modul 4: OpenCV](https://github.com/erikplol/barunastra_masterclass/wiki/Modul-4:-OpenCV)
 * Mengubah Warna Gambar
 * Deteksi Tepi dengan Canny Edge Detection
 * Menyimpan Gambar
