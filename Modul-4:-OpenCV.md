@@ -1,6 +1,7 @@
 ## Daftar Isi
 
 - [Pendahuluan](#pendahuluan)
+- [Definisi](#definisi)
 - [OpenCV-Python](#Opencv-Python)
 - [Membaca dan Menampilkan Gambar](#membaca-dan-menampilkan-gambar)
 - [Mengubah Warna Gambar](#mengubah-warna-gambar)
@@ -12,14 +13,19 @@
 - [Menggambar Bentuk (Shapes)](#menggambar-bentuk-shapes)
 
 # Pendahuluan
+Computer Vision adalah cabang dari kecerdasan buatan (Artificial Intelligence) yang memungkinkan komputer dan sistem untuk mengekstraksi informasi dari gambar, video, dan input visual lainnya, kemudian mengambil tindakan atau memberikan rekomendasi berdasarkan informasi yang diperoleh. Tujuan utama dari computer vision adalah untuk membuat komputer dapat "melihat" dan "memahami" dunia visual seperti manusia. 
+
+**Kemampuan Computer Vision**
+- Deteksi Objek (Object Detection): Menemukan dan mengidentifikasi objek tertentu dalam gambar atau video. Misalnya, mengenali mobil, pejalan kaki, atau rambu lalu lintas dalam sebuah gambar.
+- Klasifikasi Gambar (Image Classification): Mengategorikan gambar berdasarkan kelas-kelas tertentu. Sebagai contoh, sistem bisa menentukan apakah sebuah gambar adalah gambar kucing atau anjing.
+- Segmentasi Gambar (Image Segmentation): Memisahkan setiap piksel dalam gambar berdasarkan area atau objek yang berbeda. Ini bisa digunakan untuk menandai batas objek tertentu dalam gambar.
+- Pengenalan Wajah (Facial Recognition): Sistem mengenali wajah individu dalam gambar atau video, sering digunakan dalam aplikasi keamanan dan autentikasi.
+- Pelacakan Objek (Object Tracking): Mengikuti pergerakan objek di dalam video. Ini penting dalam aplikasi seperti sistem pengawasan atau pemantauan lalu lintas.
+- Pengenalan Teks (Optical Character Recognition - OCR): Mengubah teks dalam gambar atau dokumen menjadi format yang bisa dibaca oleh komputer, seperti mengenali tulisan tangan atau teks cetak dalam gambar.
+
+# Definisi
 OpenCV dibangun oleh Gary Bradski di Intel pada 1999, dan rilisan pertamanya keluar di tahun 2000. Vadim Pisarevsky bergabung dengan Gary Bradsky untuk memimpin tim perangkat lunak OpenCV Intel di Rusia. Pada tahun 2005, OpenCV digunakan pada Stanley, kendaraan yang memenangkan DARPA Grand Challenge 2005. Setelah itu, pengembangan aktif OpenCV dilanjutkan dengan dukungan dari Willow Garage, dengan Gary Bradsky dan Vadim Pisarevsky memimpin proyek ini. Saat ini, OpenCV mendukung berbagai algoritma terkait Computer Vision dan Pembelajaran Mesin (Machine Learning) yang terus berkembang setiap harinya.
 ![image](https://github.com/user-attachments/assets/8baf6321-ce65-4f15-8a40-c7d85c227b68)
-
-**Contoh Aplikasi OpenCV:**
-- Deteksi Objek
-- Pemrosesan Gambar
-- Pelacakan Objek dalam Video
-- Pengenalan Wajah
 
 # OpenCV-Python
 OpenCV-Python adalah library untuk Python yang dirancang untuk menyelesaikan masalah Computer Vision. Python adalah bahasa pemrograman umum yang dimulai oleh Guido van Rossum dan menjadi sangat populer dengan cepat, terutama karena kesederhanaan dan keterbacaan kodenya. Python memungkinkan pemrogram untuk mengekspresikan ide dalam baris kode yang lebih sedikit tanpa mengurangi keterbacaan.
