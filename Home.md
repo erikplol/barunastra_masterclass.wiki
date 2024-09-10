@@ -1,4 +1,4 @@
-## Daftar Materi
+## Barunastra Masterclass
 
 ### [Modul 1: Pengenalan Python](https://github.com/erikplol/barunastra_masterclass/wiki/Modul-1:-Pengenalan-Python)
 * Urgensi Bahasa Pemrograman Python
