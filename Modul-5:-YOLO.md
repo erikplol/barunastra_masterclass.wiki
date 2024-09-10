@@ -8,7 +8,7 @@
 
 # Pendahuluan
 YOLO (You Only Look Once) adalah salah satu model deep learning yang digunakan untuk deteksi objek dalam citra atau video. Model ini sangat populer karena kecepatannya dalam melakukan deteksi dengan akurasi yang baik. YOLO mengatasi masalah deteksi objek sebagai masalah klasifikasi dan regresi langsung dalam satu langkah, dibandingkan dengan metode sebelumnya yang memerlukan beberapa langkah (seperti R-CNN).
-YOLO diusulkan oleh Joseph Redmon dan kawan-kawan pada tahun 2016 dan telah mengalami banyak peningkatan versi, seperti YOLOv2, YOLOv3, YOLOv4, dan YOLOv5.
+YOLO diusulkan oleh Joseph Redmon dan kawan-kawan pada tahun 2016 dan telah mengalami banyak peningkatan versi, seperti YOLOv2, YOLOv3, YOLOv4, dst.
 
 # Konsep Dasar
 YOLO memecah gambar input menjadi grid. Setiap sel pada grid bertanggung jawab untuk mendeteksi objek tertentu yang berada dalam sel tersebut. Untuk setiap sel, model akan melakukan prediksi:
