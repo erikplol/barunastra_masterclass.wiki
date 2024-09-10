@@ -7,15 +7,15 @@
 - [Contoh Program](#contoh-program)
 
 # Pendahuluan
-YOLO (You Only Look Once) adalah salah satu model deep learning yang digunakan untuk deteksi objek dalam gambar atau video secara real-time. Model ini sangat populer karena kecepatannya dalam melakukan deteksi dengan akurasi yang baik. YOLO dihadirkan oleh Joseph Redmon, Santosh Divvala, Ross Girshick, dan Ali Farhadi pada jurnal penelitian mereka yang berjudul [“You Only Look Once: Unified, Real-Time Object Detection”](https://arxiv.org/abs/1506.02640). YOLO telah mengalami banyak peningkatan versi, seperti YOLOv2, YOLOv4, YOLOv8, hingga YOLOv10. YOLO  mengambil langkah untuk deteksi objek sebagai permasalahan regresi dan bukan tugas klasifikasi. Hal ini dilakukan dengan memisahkan bounding boxes dan mengaitkan probabilitas ke setiap gambar yang terdeteksi menggunakan single convolutional neural network (CNN).
+YOLO (You Only Look Once) adalah salah satu model deep learning yang digunakan untuk deteksi objek dalam gambar atau video secara real-time. Model ini sangat populer karena kecepatannya dalam melakukan deteksi dengan akurasi yang baik. YOLO dihadirkan oleh Joseph Redmon, Santosh Divvala, Ross Girshick, dan Ali Farhadi pada jurnal penelitian mereka yang berjudul [“You Only Look Once: Unified, Real-Time Object Detection”](https://arxiv.org/abs/1506.02640). YOLO telah mengalami banyak peningkatan versi, seperti YOLOv2, YOLOv4, YOLOv8, hingga YOLOv10. YOLO mengubah cara kerja deteksi objek tradisional yang sering kali terdiri dari beberapa tahapan. YOLO melakukan pendekatan berbeda dengan melihat gambar secara keseluruhan dalam sekali proses. Algoritma ini memprediksi semua bounding box dan kelas objek secara langsung dari seluruh gambar hanya dalam single convolutional neural network (CNN), itulah mengapa disebut "You Only Look Once".
 ![image](https://github.com/user-attachments/assets/1bb920b6-7b27-4d24-9a44-62e851cf1c83)
 
 # Konsep Dasar
 YOLO memecah gambar input menjadi grid. Setiap sel pada grid bertanggung jawab untuk mendeteksi objek tertentu yang berada dalam sel tersebut. Untuk setiap sel, model akan melakukan prediksi:
 - Koordinat bounding box (x, y, w, h) untuk objek.
 - Nilai keyakinan (confidence score) untuk prediksi objek tersebut.
-- Kategori kelas objek.
-Berbeda dengan metode seperti R-CNN yang menggunakan pendekatan dua tahap, YOLO adalah model satu tahap di mana deteksi dan klasifikasi objek dilakukan secara bersamaan.
+- Kategori kelas objek (probabilitas kelas).
+YOLO dilatih secara end-to-end, artinya seluruh jaringan saraf dilatih bersamaan dari input gambar sampai menghasilkan bounding box dan klasifikasi objek. Hal ini mempermudah model untuk belajar pola deteksi objek secara efisien. YOLO menggunakan fungsi kerugian (loss function) yang menggabungkan kesalahan dari lokasi bounding box (lokalisasi) dan kesalahan dalam klasifikasi objek.
 ![image](https://github.com/user-attachments/assets/c86b77ec-679b-4828-819c-f23c3a9f4b01)
 
 # Keunggulan
@@ -35,10 +35,8 @@ Berbeda dengan metode seperti R-CNN yang menggunakan pendekatan dua tahap, YOLO 
 - Model kemudian melakukan klasifikasi untuk menentukan objek apa yang terdeteksi di setiap bounding box.
 ![image](https://github.com/user-attachments/assets/280651e6-1ea5-47af-a37d-984e174c124b)
 
-# Source Code
-[Yolov8 Source Code](https://github.com/ultralytics/ultralytics)
-
 # Contoh Program
+* [Yolov8 Source Code](https://github.com/ultralytics/ultralytics)
 ```
 import cv2
 from ultralytics import YOLO
