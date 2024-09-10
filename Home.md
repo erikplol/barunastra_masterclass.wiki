@@ -31,3 +31,8 @@
 * Menggambar Bentuk (Shapes)
 
 ### [Modul 5: YOLO](https://github.com/erikplol/barunastra_masterclass/wiki/Modul-5:-YOLO)
+* Pendahuluan
+* Konsep Dasar
+* Keunggulan
+* Cara Kerja
+* Contoh Program
