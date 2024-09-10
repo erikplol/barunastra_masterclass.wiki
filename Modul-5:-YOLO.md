@@ -9,7 +9,6 @@
 # Pendahuluan
 YOLO (You Only Look Once) adalah salah satu model deep learning yang digunakan untuk deteksi objek dalam gambar atau video secara real-time. Model ini sangat populer karena kecepatannya dalam melakukan deteksi dengan akurasi yang baik. YOLO dihadirkan oleh Joseph Redmon, Santosh Divvala, Ross Girshick, dan Ali Farhadi pada jurnal penelitian mereka yang berjudul [https://arxiv.org/abs/1506.02640](“You Only Look Once: Unified, Real-Time Object Detection”). YOLO telah mengalami banyak peningkatan versi, seperti YOLOv2, YOLOv4, YOLOv8, hingga YOLOv10. YOLO  mengambil langkah untuk deteksi objek sebagai permasalahan regresi dan bukan tugas klasifikasi. Hal ini dilakukan dengan memisahkan bounding boxes dan mengaitkan probabilitas ke setiap gambar yang terdeteksi menggunakan single convolutional neural network (CNN).
 ![image](https://github.com/user-attachments/assets/1bb920b6-7b27-4d24-9a44-62e851cf1c83)
-![image](https://github.com/user-attachments/assets/aeba9b1d-1507-48db-8493-ea02d18b582e)
 
 # Konsep Dasar
 YOLO memecah gambar input menjadi grid. Setiap sel pada grid bertanggung jawab untuk mendeteksi objek tertentu yang berada dalam sel tersebut. Untuk setiap sel, model akan melakukan prediksi:
