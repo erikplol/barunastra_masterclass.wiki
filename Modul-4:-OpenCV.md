@@ -17,16 +17,22 @@ Computer Vision adalah cabang dari kecerdasan buatan (Artificial Intelligence) y
 
 **Kemampuan Computer Vision**
 - Deteksi Objek (Object Detection): Menemukan dan mengidentifikasi objek tertentu dalam gambar atau video. Misalnya, mengenali mobil, pejalan kaki, atau rambu lalu lintas dalam sebuah gambar.
+
 ![image](https://github.com/user-attachments/assets/a9ee93d8-be9d-4e1a-bc03-37cc592c0546)
 - Klasifikasi Gambar (Image Classification): Mengategorikan gambar berdasarkan kelas-kelas tertentu. Sebagai contoh, sistem bisa menentukan apakah sebuah gambar adalah gambar kucing atau anjing.
+
 ![image](https://github.com/user-attachments/assets/9177d42c-a6d3-422f-91a9-d3a35d758927)
 - Segmentasi Gambar (Image Segmentation): Memisahkan setiap piksel dalam gambar berdasarkan area atau objek yang berbeda. Ini bisa digunakan untuk menandai batas objek tertentu dalam gambar.
+
 ![image](https://github.com/user-attachments/assets/d756bf2b-ebf3-4e8b-95d1-4be654c6daeb)
 - Pengenalan Wajah (Facial Recognition): Sistem mengenali wajah individu dalam gambar atau video, sering digunakan dalam aplikasi keamanan dan autentikasi.
+
 ![image](https://github.com/user-attachments/assets/f7579a18-93bc-4970-a79f-dabee4757d2e)
 - Pelacakan Objek (Object Tracking): Mengikuti pergerakan objek di dalam video. Ini penting dalam aplikasi seperti sistem pengawasan atau pemantauan lalu lintas.
+
 ![image](https://github.com/user-attachments/assets/0c27d005-2108-4648-a66f-e04a4440c4b1)
 - Pengenalan Teks (Optical Character Recognition - OCR): Mengubah teks dalam gambar atau dokumen menjadi format yang bisa dibaca oleh komputer, seperti mengenali tulisan tangan atau teks cetak dalam gambar.
+
 ![image](https://github.com/user-attachments/assets/fbeaf36e-b88e-4956-9908-101c166c21e6)
 
 # Definisi
