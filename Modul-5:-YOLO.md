@@ -28,6 +28,9 @@ Berbeda dengan metode seperti R-CNN yang menggunakan pendekatan dua tahap, YOLO 
 - Untuk setiap sel grid, YOLO akan memprediksi beberapa kotak pembatas (bounding boxes) dan menentukan kemungkinan adanya objek di setiap kotak tersebut.
 - Model kemudian melakukan klasifikasi untuk menentukan objek apa yang terdeteksi di setiap bounding box.
 
+# Source Code
+[Yolov8 Source Code](https://github.com/ultralytics/ultralytics)
+
 # Contoh Program
 ```
 import cv2
