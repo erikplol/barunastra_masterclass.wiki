@@ -30,4 +30,4 @@
 * Menampilkan FPS (Frame per Second)
 * Menggambar Bentuk (Shapes)
 
-### Modul 5: YOLO
+### [Modul 5: YOLO](https://github.com/erikplol/barunastra_masterclass/wiki/Modul-5:-YOLO)
