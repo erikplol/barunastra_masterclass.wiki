@@ -72,3 +72,4 @@ cv2.destroyAllWindows()
 
 # Source
 * https://www.datacamp.com/blog/yolo-object-detection-explained
+* [Google Image Search](https://www.google.com/search?sca_esv=8b98dd0f836117fc&sca_upv=1&sxsrf=ADLYWIKzzlQ4-oZqFH-DubGtl7KcFFrT1g:1725974825345&q=yolo+example&udm=2&fbs=AEQNm0DYVld7NGDZ8Pi819Yg8r6em07j6rW9d2jUMtr8MB7htoxbI0iAKNRPykigVf3e9aputkbr8jzmN5LYbANOqrq5HYnx4MjtyMxZ94LvgeHWmGBcuWUoydKfNaoB5JMdZlMtXmg2De2y5O7nn-eTbNdYHsRiT1RQ-pB6qp3ejXJ5VpdCk5NA1Jug5hVR16L7F-A1C1p-4xpfp7qj2HsGNaipPZQOiw&sa=X&ved=2ahUKEwjLlOyivbiIAxVM2TgGHfxdKRoQtKgLegQIDhAB&biw=712&bih=702&dpr=1.25)
