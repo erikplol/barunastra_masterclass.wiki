@@ -1,7 +1,6 @@
 ## Daftar Isi
 
 - [Urgensi Bahasa Pemrograman Python](#urgensi-bahasa-pemrograman-python)
-- [Instalasi di Windows](#instalasi-di-windows)
 - [Aturan Dasar Python](#aturan-dasar-python)
     + [Penulisan Statement](#penulisan-statement)
     + [Penulisan String](#penulisan-string)
