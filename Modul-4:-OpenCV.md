@@ -9,7 +9,6 @@
 - [Menyimpan Gambar](#menyimpan-gambar)
 - [Mengakses Kamera/Webcam](#mengakses-kamera/webcam)
 - [Menambahkan Teks pada Video](#menambahkan-teks-pada-video)
-- [Menampilkan FPS (Frame per Second)](#menampilkan-fps-frame-per-second)
 - [Menggambar Bentuk (Shapes)](#menggambar-bentuk-shapes)
 
 # Pendahuluan
@@ -162,44 +161,6 @@ Parameter cv2.putText():
 * (255, 255, 255): Warna teks dalam format BGR (putih dalam contoh ini).
 * 2: Ketebalan garis teks.
 * cv2.LINE_AA: Jenis garis yang digunakan (Anti-Aliasing).
-
-# Menampilkan FPS (Frame per Second)
-Untuk menampilkan FPS, kita bisa menghitung waktu yang dibutuhkan untuk memproses setiap frame dan kemudian menghitung FPS. Berikut contohnya:
-```
-import cv2
-import time
-
-cap = cv2.VideoCapture(0)
-
-# Waktu awal untuk menghitung FPS
-prev_frame_time = 0
-new_frame_time = 0
-
-while True:
-    ret, frame = cap.read()
-    if not ret:
-        break
-
-    # Menghitung FPS
-    new_frame_time = time.time()
-    fps = 1 / (new_frame_time - prev_frame_time)
-    prev_frame_time = new_frame_time
-
-    # Menampilkan FPS di video
-    font = cv2.FONT_HERSHEY_SIMPLEX
-    cv2.putText(frame, f'FPS: {int(fps)}', (10, 50), font, 1, (255, 0, 0), 2, cv2.LINE_AA)
-
-    cv2.imshow('Video Streaming', frame)
-    
-    if cv2.waitKey(1) & 0xFF == ord('q'):
-        break
-
-cap.release()
-cv2.destroyAllWindows()
-```
-Penjelasan perhitungan FPS:
-* new_frame_time diambil menggunakan time.time() untuk menangkap waktu saat ini.
-* FPS dihitung sebagai kebalikan dari selisih waktu antara frame sebelumnya dan frame saat ini.
 
 # Menggambar Bentuk (Shapes)
 OpenCV menyediakan fungsi untuk menggambar bentuk seperti garis, lingkaran, persegi panjang, dll. Berikut contohnya:
