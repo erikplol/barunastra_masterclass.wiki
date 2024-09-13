@@ -1,7 +1,5 @@
 ## Barunastra Masterclass
 
-[Barunastra Master Class English Version](https://github.com/erikplol/barunastra_masterclass_en/wiki)
-
 ### [Modul 1: Pengenalan Python](https://github.com/erikplol/barunastra_masterclass/wiki/Modul-1:-Pengenalan-Python)
 * Urgensi Bahasa Pemrograman Python
 * Instalasi di Windows
