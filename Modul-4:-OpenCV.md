@@ -7,7 +7,7 @@
 - [Mengubah Warna Gambar](#mengubah-warna-gambar)
 - [Deteksi Tepi dengan Canny Edge Detection](#deteksi-tepi-dengan-canny-edge-detection)
 - [Menyimpan Gambar](#menyimpan-gambar)
-- [Mengakses Kamera/Webcam](#mengakses-kamera/webcam)
+- [Mengakses Kamera/Webcam](#mengakses-kamerawebcam)
 - [Menambahkan Teks pada Video](#menambahkan-teks-pada-video)
 - [Menggambar Bentuk (Shapes)](#menggambar-bentuk-shapes)
 
