@@ -41,29 +41,39 @@ YOLO dilatih secara end-to-end, artinya seluruh jaringan saraf dilatih bersamaan
 import cv2
 from ultralytics import YOLO
 
-# Memuat model YOLOv8 yang sudah pre-trained
-model = YOLO('yolov8s.pt')
+# Load YOLOv8 model (YOLOv8n is the nano version, faster for real-time detection)
+model = YOLO('yolov8n.pt')  # You can use other models like 'yolov8s.pt', 'yolov8m.pt', etc.
 
-# Memuat video
+# Initialize the webcam
 cap = cv2.VideoCapture(0)
 
-# Membaca frame demi frame
-while cap.isOpened():
+# Check if the webcam opened correctly
+if not cap.isOpened():
+    print("Error: Could not open video.")
+    exit()
+
+while True:
+    # Capture frame-by-frame
     ret, frame = cap.read()
+
     if not ret:
+        print("Failed to grab frame")
         break
-    
-    # Deteksi objek pada frame
+
+    # Perform object detection using YOLOv8
     results = model(frame)
-    
-    # Menampilkan frame hasil deteksi
-    cv2.imshow('YOLOv8 Detection', frame)
-    
-    # Tekan 'q' untuk keluar
+
+    # Draw bounding boxes and labels on the frame
+    annotated_frame = results[0].plot()
+
+    # Display the resulting frame with bounding boxes and labels
+    cv2.imshow('YOLOv8 Object Detection', annotated_frame)
+
+    # Press 'q' to exit
     if cv2.waitKey(1) & 0xFF == ord('q'):
         break
 
-# Melepaskan video capture dan menutup semua jendela
+# Release the webcam and close the window
 cap.release()
 cv2.destroyAllWindows()
 ```
