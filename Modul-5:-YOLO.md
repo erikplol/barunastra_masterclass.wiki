@@ -45,7 +45,7 @@ from ultralytics import YOLO
 model = YOLO('yolov8s.pt')
 
 # Memuat video
-cap = cv2.VideoCapture('path_to_your_video.mp4')
+cap = cv2.VideoCapture(0)
 
 # Membaca frame demi frame
 while cap.isOpened():
